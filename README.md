@@ -42,6 +42,8 @@ npm run test:live -- https://your-app.onrender.com    # 50 clients, delivery tim
 2. In Render choose New, Blueprint, pick this repo, and fill in `DATABASE_URL` and `GEMINI_API_KEY`. `GROQ_API_KEY` is an optional backup.
 3. Check that `/api/status` says `"database":"postgres"` and, after a few chat messages or questions, that `ai.ok` is above 0.
 
+Don't deploy without `DATABASE_URL`: the embedded database uses about 760 MB of memory, more than Render's free 512 MB, and its data would be wiped on restart. With Postgres the server uses about 150 MB.
+
 Render's free plan sleeps after 15 minutes without traffic and takes about a minute to wake. A sleeping server bowls no balls, so for an always-live link use a paid instance, or an uptime monitor calling `/api/health` every 5 minutes. After a restart the match continues from the last stored ball.
 
 ## API
