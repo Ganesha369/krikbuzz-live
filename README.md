@@ -2,7 +2,7 @@
 
 A live cricket match centre: scores, ball-by-ball commentary, over predictions, fan chat and "Ask the match". A built-in simulator keeps the match with id `demo` running forever, one ball every 2.5 seconds.
 
-**Live link:** _add your Render URL here_
+**Live link:** https://krikbuzz-live-todo.onrender.com/
 
 ## Test logins
 
