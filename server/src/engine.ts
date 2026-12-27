@@ -11,7 +11,7 @@ import { PhraseBank, writeCommentary } from "./ai/commentary.js";
 import { writeSummary } from "./ai/summary.js";
 import { config } from "./config.js";
 
-const LEASE_MS = 8000;
+const LEASE_MS = 6000;
 interface Runner { m: MatchRow; state: MatchState; seq: number; timer: NodeJS.Timeout | null; due: number; chain: Promise<unknown> }
 
 export class Engine {

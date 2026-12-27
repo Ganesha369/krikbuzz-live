@@ -22,7 +22,7 @@ export const BUILT_IN: Bank = {
   wide: ["{bowler} strays and the umpire calls it wide.", "Too far from {batter}, wide ball."],
   noball: ["{bowler} oversteps, no-ball. Free hit coming up.", "No-ball from {bowler}, and {batter} gets a free hit."],
   bye: ["Past {batter} and past the keeper too, byes taken.", "{bowler} beats {batter}, but they run the bye."],
-  legbye: ["Off the pads and away, leg byes.", "{batter} misses, but they run the leg bye."],
+  legbye: ["Off the pads of {batter} and away, leg byes.", "{batter} misses, but they run the leg bye."],
   bowled: ["Bowled him! {bowler} knocks over {player}.", "Through the gate! {player} is bowled by {bowler}."],
   caught: ["Caught! {fielder} holds on and {player} has to go.", "{player} picks out {fielder}. {bowler} strikes!"],
   lbw: ["Plumb! {player} is lbw to {bowler}.", "Trapped in front! {bowler} removes {player}."],
